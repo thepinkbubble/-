@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品详情 - 复古印花连衣裙 - CHIC</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 复制 index.html 的 header 部分 -->
+    <header class="main-header">
+        <!-- ... header 内容相同 ... -->
+    </header>
+
+    <main class="product-detail-page">
+        <div class="container">
+            <div class="product-detail-container">
+                <div class="product-images">
+                    <img id="main-image" src="images/products/dress1.jpg" alt="复古印花连衣裙">
+                    <!-- 缩略图可以在这里实现，为了简化我们先只用一张主图 -->
+                </div>
+                <div class="product-info">
+                    <span class="product-category">连衣裙</span>
+                    <h1>复古印花连衣裙</h1>
+                    <p class="price">¥899</p>
+
+                    <div class="product-description">
+                        <p>这款连衣裙采用100%桑蚕丝面料，触感丝滑垂坠。独特的花卉印花灵感源自18世纪的宫廷艺术，将经典与现代巧妙融合。V领设计与高腰线设计，完美修饰身形，尽显优雅女性魅力。</p>
+                    </div>
+                    
+                    <div class="product-options">
+                        <div class="option-group">
+                            <h3>颜色</h3>
+                            <div class="color-options">
+                                <input type="radio" id="color-ivory" name="color" value="象牙白" checked>
+                                <label for="color-ivory" class="color-swatch" style="background-color: #f0f0dd;"></label>
+                                <input type="radio" id="color-navy" name="color" value="深海蓝">
+                                <label for="color-navy" class="color-swatch" style="background-color: #1e3a5f;"></label>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <h3>尺码</h3>
+                            <div class="size-options">
+                                <input type="radio" id="size-s" name="size" value="S">
+                                <label for="size-s">S</label>
+                                <input type="radio" id="size-m" name="size" value="M" checked>
+                                <label for="size-m">M</label>
+                                <input type="radio" id="size-l" name="size" value="L">
+                                <label for="size-l">L</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn">-</button>
+                            <input type="number" value="1" min="1" id="quantity">
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 复制 index.html 的 footer 部分 -->
+    <footer class="main-footer">
+        <!-- ... footer 内容相同 ... -->
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
